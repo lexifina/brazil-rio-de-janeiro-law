@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 101, DE 13 DE NOVEMBRO DE 2001.
+
+Lei Complementar nº 101/2001 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/bc8c302c056f6be303256b810066ccbe?OpenDocument
+
+ALTERA A LEI COMPLEMENTAR N.º 69, DE 19 DE NOVEMBRO DE 1990.
