@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 72, DE 14 DE MARÇO DE 1991.
+
+Lei Complementar nº 72/1991 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/bb5178945601616d032565ae00765cbd?OpenDocument
+
+ALTERA A LEI COMPLEMENTAR Nº 28, DE 21 DE MAIO DE 1982.
