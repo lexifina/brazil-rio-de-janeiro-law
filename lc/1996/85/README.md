@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 85, DE 13 DE JUNHO DE 1996.
+
+Lei Complementar nº 85/1996 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/b2a6cd9ccdb1f5be03256500006c3f90?OpenDocument
+
+DÁ NOVA REDAÇÃO AO INCISO VI E AO § 1º DO ARTIGO 52 DO DECRETO-LEI Nº 220, DE 18 DE JULHO DE 1975.
