@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 92, DE 15 DE MAIO DE 2000.
+
+Lei Complementar nº 92/2000 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/ce9ea74eea6cd112032568e9005c5b50?OpenDocument
+
+ALTERA A LEI COMPLEMENTAR Nº 28, DE 21 DE MAIO DE 1982, E DÁ OUTRAS PROVIDÊNCIAS
