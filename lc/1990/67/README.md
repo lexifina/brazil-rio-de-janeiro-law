@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 67, DE 31 DE OUTUBRO DE 1990.
+
+Lei Complementar nº 67/1990 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/33f4eaedafc6c4c7032565d0006535a5?OpenDocument
+
+ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 28, DE 21 DE MAIO DE 1982.
