@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 174, DE 20 DE OUTUBRO DE 2016.
+
+Lei Complementar nº 174/2016 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/e12e8560ce260abd8325809c005aa158?OpenDocument
+
+ALTERA A LEI COMPLEMENTAR Nº 106, DE 3 DE JANEIRO DE 2003.
