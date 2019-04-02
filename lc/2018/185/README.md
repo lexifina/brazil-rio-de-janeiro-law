@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 185 DE 02 DE ABRIL DE 2019.
+
+Lei Complementar nº 185/2018 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/fb44b8a6fa89badf8325841e005baa1c?OpenDocument
+
+ALTERA O ARTIGO 7º DA LEI COMPLEMENTAR Nº 103, DE 18 DE MARÇO DE 2002.
