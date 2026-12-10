@@ -1,0 +1,5 @@
+# LEI N.º 11.390 DE 10 DE DEZEMBRO DE 2026
+
+Lei nº 11.390/2026 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/d3c7c3c664c39ea803258eca0049a3cf?OpenDocument
+
+DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO VRB SOCIAL.
