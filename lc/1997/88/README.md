@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 88, DE 23 DE DEZEMBRO DE 1997.
+
+Lei Complementar nº 88/1997 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/5dd9e75cd04994a30325657a00651a9f?OpenDocument
+
+REVOGA DISPOSIÇÕES DAS LEIS COMPLEMENTARES Nº 63/90 e Nº 68/90.

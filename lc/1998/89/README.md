@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 89, DE 17 DE JULHO DE 1998.
+
+Lei Complementar nº 89/1998 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/ab2c7a9f989fbfee032566480066cd2a?OpenDocument
+
+ALTERA A LEI COMPLEMENTAR Nº 87, DE 16/12/97, E DÁ OUTRAS PROVIDÊNCIAS

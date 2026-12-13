@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 45, DE 24 DE JULHO DE 1985.
+
+Lei Complementar nº 45/1985 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/4e92dc1ced1ab3c50325664900615de0?OpenDocument
+
+DÁ NOVA REDAÇÃO AO § 1º DO ARTIGO 35 DA LEI COMPLEMENTAR Nº 8, DE 25 DE OUTUBRO DE 1977

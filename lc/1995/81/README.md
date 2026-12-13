@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 81, DE 19 DE DEZEMBRO DE 1995.
+
+Lei Complementar nº 81/1995 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/6fc5b7d9de8189d903256500006aaccc?OpenDocument
+
+REVOGA O ARTIGO 120 DA LEI COMPLEMENTAR N.º 63/90.

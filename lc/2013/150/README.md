@@ -1,0 +1,5 @@
+# LEI COMPLEMENTAR Nº 150, DE 03 DE OUTUBRO DE 2013.
+
+Lei Complementar nº 150/2013 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/a99e317a9cfec383032568620071f5d2/d71be43c8fa48b5583257c000061cd57?OpenDocument
+
+ALTERA O ART. 7º DA LEI COMPLEMENTAR Nº 129, DE 10 DE SETEMBRO DE 2009.

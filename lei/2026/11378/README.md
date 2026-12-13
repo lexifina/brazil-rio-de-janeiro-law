@@ -1,0 +1,5 @@
+# LEI N.º 11.378 DE 27 DE NOVEMBRO DE 2026
+
+Lei nº 11.378/2026 · http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/46fbbccdc6b2dfd203258ebf0045fe08?OpenDocument
+
+DECLARA GUAPIMIRIM COMO A CAPITAL ESTADUAL DA BIODIVERSIDADE.
